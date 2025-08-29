@@ -1,0 +1,19 @@
+{
+  "name": "jellyfin-msx-client",
+  "version": "1.0.0",
+  "description": "Cliente Jellyfin para Media Station X",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "dev": "nodemon src/main.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0",
+    "cors": "^2.8.5",
+    "express": "^4.17.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
